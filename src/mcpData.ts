@@ -367,6 +367,16 @@ export const MCP_DATA: MCPTool[] = [
   },
 
   // --- AI & SEARCH ---
+  {
+    id: 'altworthy',
+    name: 'Altworthy',
+    category: 'AI',
+    description: 'Find alternatives to Big Tech apps and compare ownership, prices and licenses with dated sources.',
+    vendor: 'Official',
+    command: 'npx',
+    args: ['-y', 'mcp-remote@0.20.0', 'https://altworthy.com/mcp'],
+    homepage: 'https://altworthy.com/agents'
+  },
   { 
     id: 'brave-search', 
     name: 'Brave Search', 
